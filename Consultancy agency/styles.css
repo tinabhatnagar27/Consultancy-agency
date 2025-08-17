@@ -1,0 +1,23 @@
+body {
+  margin: 0; font-family: sans-serif; background: #fafafb; color: #222;
+}
+header, footer { background: #eee; padding: 1em; }
+header { position: sticky; top: 0;}
+nav a { margin: 0 0.7em; text-decoration: none; color: #093; font-weight: 500;}
+.logo { height: 48px; }
+.cta { background: #2d7f3f; color: #fff; padding: 0.6em 1.2em; border-radius: 3px; text-decoration: none; margin-right:0.6em; }
+.cta.secondary { background: #fff; color: #2d7f3f; border: 1px solid #2d7f3f;}
+.cta-strip { display: flex; align-items: center; justify-content: center; background: #f3f5f7; padding: 1.2em; }
+.hero { text-align: center; padding: 2em 1em; }
+.hero-img { width: 100%; max-width: 700px; height: auto; border-radius: 12px; }
+.values { display: flex; gap: 1em; justify-content: center; margin: 2em 0 1em 0;}
+.value-box { background: #e2fbe2; padding: 1em 2em; border-radius: 6px; min-width: 180px; }
+.service-cards { display: flex; gap: 1em; flex-wrap: wrap; justify-content: center;}
+.service-card { background: #fff; border-radius: 7px; box-shadow: 0 3px 10px #eee; padding: 1.2em; width: 220px; margin: 0.75em 0; }
+.service-card img { width: 36px; height: 36px; }
+footer { text-align: center; font-size: 0.95em;}
+.floating-whatsapp {position:fixed;bottom:20px;right:20px;}
+.floating-whatsapp img {width:50px;height:50px;}
+@media (max-width: 700px) {
+  .values, .service-cards { flex-direction: column; align-items: center;}
+}
